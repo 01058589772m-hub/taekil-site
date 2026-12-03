@@ -316,7 +316,7 @@
   for(let i=0;i<first;i++)h+='<div class="cell out"></div>';
   for(let d=1;d<=days;d++){
     const w=(first+d-1)%7, pk=picks.includes(d);
-    h+=`<div class="cell${w===0?' sun':''}${pk?' pick':''}"><span class="d">${d}</span><span class="g">${ganji(Y,M,d)}</span>${pk?'<span class="seal">吉</span>':''}</div>`;
+    h+=`<div class="cell${w===0?' sun':''}${pk?' pick':''}"><span class="d">${d}</span><span class="g">${ganji(Y,M,d)}</span>${pk?'<span class="seal"></span>':''}</div>`;
   }
   const tail=(7-(first+days)%7)%7;
   for(let i=0;i<tail;i++)h+='<div class="cell out"></div>';
