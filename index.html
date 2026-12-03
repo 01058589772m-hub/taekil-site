@@ -3,327 +3,353 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>길일당 | 결혼·이사·출산 택일 전문</title>
-<meta name="description" content="결혼택일, 이사 손없는날, 출산택일(제왕절개 날짜), 개업·수술 택일. 명리 상담가가 사주를 직접 보고 길일과 이유를 PDF 택일서로 보내드립니다. 19,000원부터.">
-<meta property="og:title" content="길일당 | 결혼·이사·출산 택일 전문">
-<meta property="og:description" content="사주를 직접 보고 고른 길일, 이유까지 적은 PDF 택일서. 19,000원부터.">
+<title>날결 | 결혼·출산·개업 택일</title>
+<meta name="description" content="결혼택일, 출산택일(제왕절개 날짜·시간), 개업·계약·수술 택일. 명리 상담가가 사주를 직접 보고 고른 날과 그 이유를 택일서로 보내드립니다.">
+<meta property="og:title" content="날결 | 사주에 맞춰 고르는 날">
+<meta property="og:description" content="결혼·출산·개업 택일. 사주를 직접 보고 고른 날과 그 이유를 택일서로 보내드립니다.">
+<meta name="theme-color" content="#1a1917">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@300;400;500&family=IBM+Plex+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
 <header class="top">
   <div class="wrap">
-    <a class="logo" href="#">길일당<span>.</span></a>
+    <a class="logo" href="#"><i></i>날결</a>
     <nav>
-      <a href="#price">가격</a>
-      <a href="#how">진행 방식</a>
-      <a href="#sample">택일서 샘플</a>
-      <a href="#faq">FAQ</a>
+      <a href="#about">택일이란</a>
+      <a href="#price">상품</a>
+      <a href="#sample">택일서</a>
+      <a href="#faq">문의</a>
       <a class="cta" href="#order">주문하기</a>
     </nav>
   </div>
 </header>
 
 <main>
-<section class="hero">
+<section class="hero" style="padding:0">
   <div class="wrap">
-    <div class="seal">吉日堂 · 택일 전문</div>
-    <h1 class="serif">좋은 날은 <em>사주</em>에 맞춰<br>따로 있습니다</h1>
-    <p>결혼, 이사, 출산, 개업까지. 명리 상담가가 두 분의 사주를 직접 보고 길일을 고른 뒤, 왜 그 날인지 이유까지 적어 PDF 택일서로 보내드립니다.</p>
-    <a class="btn" href="#order">택일 주문하기</a><a class="btn ghost" href="#price">가격 보기</a>
-    <div class="chips">
-      <span class="chip">결혼택일</span><span class="chip">이사 손없는날</span><span class="chip">출산·제왕절개 택일</span><span class="chip">개업·계약</span><span class="chip">수술 날짜</span>
+    <div>
+      <div class="kicker">결혼 · 출산 · 개업 택일</div>
+      <h1>좋은 날은<br>달력이 아니라<br>사주에 있습니다</h1>
+      <p class="sub">같은 손 없는 날도 사람마다 다르게 작용합니다. 날결은 두 분의 사주를 직접 풀어 그 해, 그 달, 그 날의 기운이 맞는 날만 고르고, 왜 그 날인지 한 줄씩 적어 드립니다.</p>
+      <div class="acts"><a class="btn" href="#order">택일 주문하기</a><a class="btn line" href="#price">상품 보기</a></div>
+      <div class="facts">
+        <div><b>19,000원</b>부터</div>
+        <div><b>48시간</b>안에 택일서</div>
+        <div><b>사람이 직접</b>사주 풀이</div>
+      </div>
+    </div>
+    <div class="alm" aria-label="택일 달력 예시">
+      <div class="alm-head">
+        <div class="m" id="almMonth">4월<small>APRIL</small></div>
+        <div class="y" id="almYear">2027 정미년<br>일진 표기</div>
+      </div>
+      <div class="alm-grid" id="almGrid"></div>
+      <div class="alm-foot"><span>사주에 맞춰 고른 날 (예시)</span><span>날짜 아래는 그날의 일진</span></div>
     </div>
   </div>
 </section>
 
-<section class="alt">
+<section id="about">
   <div class="wrap">
-    <div class="eyebrow">WHY 길일당</div>
-    <h2>달력의 길일이 아니라, 내 사주의 길일</h2>
-    <p class="lead">달력에 적힌 손없는날은 모두에게 같습니다. 길일당은 의뢰하신 분의 사주와 맞는 날만 골라 드립니다.</p>
-    <div class="grid3">
-      <div class="card"><div class="num">01</div><h3>사람이 직접 봅니다</h3><p>자동 계산기가 아니라 명리 상담가가 원국과 그 날의 기운을 하나하나 대조해 고릅니다.</p></div>
-      <div class="card"><div class="num">02</div><h3>이유까지 적어 드립니다</h3><p>날짜만 던지지 않습니다. 각 후보일이 왜 좋은지, 피해야 할 날은 왜 피하는지 한 줄씩 설명합니다.</p></div>
-      <div class="card"><div class="num">03</div><h3>합리적인 가격</h3><p>통화 상담을 옵션으로 빼고 PDF 택일서로 정리해, 시중 택일의 절반 수준 가격으로 받아보실 수 있습니다.</p></div>
+    <div class="sec-head">
+      <div><span class="lab">택일이란</span><h2>날을 고르는 일은<br>사람을 읽는 일입니다</h2></div>
+      <p>달력에 적힌 길일은 모두에게 같습니다. 택일은 그날의 기운이 의뢰하신 분의 사주와 부딪히지 않고 힘을 보태는지를 하나하나 맞춰 보는 일입니다.</p>
+    </div>
+    <div class="three">
+      <div><h3>사람이 직접 봅니다</h3><p>자동 계산기가 아니라 명리 상담가가 원국과 그날의 일진, 월건, 세운을 직접 대조해 고릅니다.</p></div>
+      <div><h3>이유를 적어 드립니다</h3><p>날짜만 드리지 않습니다. 후보일마다 고른 이유를, 피해야 할 날에는 피하는 이유를 적습니다.</p></div>
+      <div><h3>필요한 만큼만 받습니다</h3><p>긴 통화 상담 대신 택일서로 정리해 드려 부담 없는 가격을 유지합니다. 설명이 필요하면 통화를 더할 수 있습니다.</p></div>
     </div>
   </div>
 </section>
 
-<section id="price">
+<section id="price" class="tint">
   <div class="wrap">
-    <div class="eyebrow">PRICE</div>
-    <h2>택일 상품</h2>
-    <p class="lead">원하시는 기간을 알려주시면 그 안에서 사주에 맞는 날을 골라 드립니다.</p>
-    <div class="event">🎉 <b>오픈 이벤트</b> · 선착순 30분께 후기 작성 조건으로 <b>50% 할인</b>해 드립니다.</div>
-    <div class="grid3">
-      <div class="card price">
-        <h3>라이트 택일</h3>
-        <div class="for">이사·입주·개업·계약·수술·여행 등 1인 기준</div>
-        <div class="amt">19,000<small>원</small></div>
-        <ul>
-          <li>원하는 기간 안의 길일 3개</li>
-          <li>날짜별 이유 설명</li>
-          <li>피해야 할 날 표시</li>
-          <li>PDF 택일서, 48시간 이내</li>
-        </ul>
-        <a class="btn" href="#order" data-pick="라이트 택일">선택하기</a>
+    <div class="sec-head">
+      <div><span class="lab">상품</span><h2>세 가지 택일</h2></div>
+      <p>원하시는 기간을 알려 주시면 그 안에서 사주에 맞는 날을 골라 드립니다. 모든 택일서는 PDF로 이메일 발송됩니다.</p>
+    </div>
+    <div class="menu">
+      <div class="item">
+        <div><h3>결혼 택일</h3><div class="for">예비부부 두 분의 사주 기준</div></div>
+        <ul><li>길일 5개와 추천 순위</li><li>예식에 좋은 시간대</li><li>두 분 사주와의 조화 설명, 피해야 할 날</li><li>입금 확인 후 72시간 안에 발송</li></ul>
+        <div class="pr"><div class="won">39,000<small>원</small></div><a href="#order" data-pick="결혼 택일">이 택일로 주문</a></div>
       </div>
-      <div class="card price best">
-        <span class="badge">가장 많이 찾는</span>
-        <h3>결혼 택일</h3>
-        <div class="for">예비부부 두 분 사주 기준</div>
-        <div class="amt">39,000<small>원</small></div>
-        <ul>
-          <li>길일 5개와 추천 순위</li>
-          <li>예식에 좋은 시간대</li>
-          <li>두 분 사주와의 조화 설명</li>
-          <li>PDF 택일서, 72시간 이내</li>
-        </ul>
-        <a class="btn" href="#order" data-pick="결혼 택일">선택하기</a>
+      <div class="item">
+        <div><h3>출산 택일</h3><div class="for">제왕절개 · 유도분만 날짜와 시간</div></div>
+        <ul><li>병원 가능 기간 안의 날짜와 시간 후보 5개</li><li>후보별 아이 사주 요약</li><li>1회 재선정과 15분 전화 설명 포함</li><li>입금 확인 후 72시간 안에 발송</li></ul>
+        <div class="pr"><div class="won">79,000<small>원</small></div><a href="#order" data-pick="출산 택일">이 택일로 주문</a></div>
       </div>
-      <div class="card price">
-        <h3>출산 택일</h3>
-        <div class="for">제왕절개·유도분만 날짜와 시간</div>
-        <div class="amt">79,000<small>원</small></div>
-        <ul>
-          <li>병원 가능 기간 안의 날짜+시간 후보 5개</li>
-          <li>후보별 아이 사주 요약</li>
-          <li>1회 재선정, 15분 전화 설명 포함</li>
-          <li>PDF 택일서, 72시간 이내</li>
-        </ul>
-        <a class="btn" href="#order" data-pick="출산 택일">선택하기</a>
+      <div class="item">
+        <div><h3>개인 택일</h3><div class="for">개업 · 계약 · 수술 · 출국 · 면접 등 한 분 기준</div></div>
+        <ul><li>원하는 기간 안의 길일 3개</li><li>날짜별 고른 이유</li><li>피해야 할 날 표시</li><li>입금 확인 후 48시간 안에 발송</li></ul>
+        <div class="pr"><div class="won">19,000<small>원</small></div><a href="#order" data-pick="개인 택일">이 택일로 주문</a></div>
       </div>
     </div>
-    <p class="opts">추가 옵션 · <b>급행 24시간</b> +10,000원 · <b>15분 전화 설명</b> +10,000원 · <b>이사 방위</b> +10,000원 · <b>후보일 재선정</b> +9,900원</p>
+    <div class="addons">
+      <div><b>급행 +10,000원</b>24시간 안에 발송</div>
+      <div><b>전화 설명 +10,000원</b>15분 통화로 풀이 설명</div>
+      <div><b>재선정 +9,900원</b>예식장·병원 일정에 맞춰 다시 고름</div>
+    </div>
+    <p class="note-line"><b>오픈 기념</b> 선착순 30분께 후기 작성 조건으로 50% 할인해 드립니다. 입금 안내 때 할인 금액으로 알려 드립니다.</p>
   </div>
 </section>
 
-<section id="how" class="alt">
+<section id="how">
   <div class="wrap">
-    <div class="eyebrow">HOW IT WORKS</div>
-    <h2>진행 방식</h2>
-    <p class="lead">주문서 작성부터 택일서 수령까지, 통화 없이도 진행됩니다.</p>
+    <div class="sec-head">
+      <div><span class="lab">진행</span><h2>통화 없이도<br>끝까지 진행됩니다</h2></div>
+      <p>주문서 한 장이면 충분합니다. 궁금한 점은 요청 사항에 적어 주시면 택일서에 함께 답해 드립니다.</p>
+    </div>
     <div class="steps">
-      <div class="step"><div class="num">1</div><b>주문서 작성</b><p>상품을 고르고 생년월일시와 원하시는 기간을 적어 주세요.</p></div>
-      <div class="step"><div class="num">2</div><b>입금 안내</b><p>주문을 확인하는 대로 금액과 입금 계좌를 문자로 안내드립니다.</p></div>
-      <div class="step"><div class="num">3</div><b>사주 분석·택일</b><p>입금 확인 후 상담가가 직접 사주를 보고 날짜를 고릅니다.</p></div>
-      <div class="step"><div class="num">4</div><b>PDF 택일서 수령</b><p>약속한 시간 안에 이메일로 택일서를 보내드립니다.</p></div>
+      <div class="step"><div class="n">하나</div><b>주문서 작성</b><p>상품을 고르고 생년월일시와 원하시는 기간을 적어 주세요.</p></div>
+      <div class="step"><div class="n">둘</div><b>입금 안내</b><p>주문을 확인하는 대로 금액과 계좌를 문자로 알려 드립니다.</p></div>
+      <div class="step"><div class="n">셋</div><b>사주 풀이와 택일</b><p>입금이 확인되면 상담가가 직접 사주를 보고 날을 고릅니다.</p></div>
+      <div class="step"><div class="n">넷</div><b>택일서 수령</b><p>약속한 시간 안에 이메일로 PDF 택일서를 보내 드립니다.</p></div>
     </div>
   </div>
 </section>
 
-<section id="sample">
-  <div class="wrap">
-    <div class="eyebrow">SAMPLE</div>
-    <h2>이렇게 받아보십니다</h2>
-    <p class="lead">결혼 택일서 예시의 일부입니다. 실제 택일서는 2~4쪽으로 구성됩니다.</p>
-    <div class="sample">
+<section id="sample" class="tint">
+  <div class="wrap sheet-wrap">
+    <div class="sheet-side">
+      <span class="lab" style="font-size:13px;color:var(--stone);border-top:1px solid var(--ink);padding-top:10px;display:block;margin-bottom:14px">택일서</span>
+      <h2 style="margin-bottom:18px">이렇게 받아 보십니다</h2>
+      <p>결혼 택일서의 일부를 옮긴 예시입니다. 실제 택일서는 2~4쪽으로 구성됩니다.</p>
+      <ul>
+        <li>의뢰 정보와 두 분 사주 원국</li>
+        <li>추천 날짜와 시간, 순위별 이유</li>
+        <li>피해야 할 날과 그 이유</li>
+        <li>준비할 때 참고할 점</li>
+      </ul>
+    </div>
+    <div class="sheet">
+      <div class="stamp">날결<br>擇日</div>
       <h4>결혼 택일서</h4>
-      <div class="meta">의뢰 기간 2027년 4월~6월 · 토·일 예식 희망</div>
+      <div class="meta">의뢰 기간 2027년 4월 ~ 6월 · 토 · 일 예식 희망</div>
+      <div class="tbl">
       <table class="t">
-        <thead><tr><th>순위</th><th>날짜</th><th>시간</th><th>이유</th></tr></thead>
+        <thead><tr><th></th><th>날짜</th><th>시간</th><th>고른 이유</th></tr></thead>
         <tbody>
-          <tr><td class="rank">1</td><td>○월 ○일 (토)</td><td>오전 11시~13시</td><td>두 분 일간을 모두 돕는 기운이 들어오는 날로, 부부궁과 충돌이 없습니다.</td></tr>
-          <tr><td class="rank">2</td><td>○월 ○일 (일)</td><td>오후 13시~15시</td><td>신부 쪽 용신이 강해지는 날로, 가정의 안정을 뜻합니다.</td></tr>
-          <tr><td class="rank">3</td><td>○월 ○일 (토)</td><td>오전 11시~13시</td><td>무난한 길일이며 두 분 띠와 형·충이 없습니다.</td></tr>
+          <tr><td class="rk">1</td><td class="nw">○월 ○일 (토)</td><td class="nw">11시 ~ 13시</td><td>두 분 일간을 함께 돕는 기운이 드는 날로, 부부의 자리와 부딪힘이 없습니다.</td></tr>
+          <tr><td class="rk">2</td><td class="nw">○월 ○일 (일)</td><td class="nw">13시 ~ 15시</td><td>신부 쪽에 필요한 기운이 강해지는 날로, 가정의 안정을 뜻합니다.</td></tr>
+          <tr><td class="rk">3</td><td class="nw">○월 ○일 (토)</td><td class="nw">11시 ~ 13시</td><td>무난한 길일이며 두 분 띠와 형 · 충이 없습니다.</td></tr>
         </tbody>
       </table>
-      <p class="note">피해야 할 날: ○월 ○일 (신랑 일지와 충) · ○월 ○일 (신부 원진) …</p>
-      <div class="wm">SAMPLE · 吉日堂</div>
+      </div>
+      <p class="avoid">피해야 할 날 · ○월 ○일 신랑 일지와 충 · ○월 ○일 신부와 원진</p>
+      <p class="mark">예시 문서입니다. 날짜는 의뢰하신 분의 사주에 따라 달라집니다.</p>
     </div>
   </div>
 </section>
 
-<section id="order" class="alt">
+<section id="order">
   <div class="wrap">
-    <div class="eyebrow">ORDER</div>
-    <h2>택일 주문서</h2>
-    <p class="lead">작성해 주신 내용은 택일에만 사용합니다. 제출 후 확인하는 대로 입금 안내 문자를 드립니다.</p>
+    <div class="sec-head">
+      <div><span class="lab">주문</span><h2>택일 주문서</h2></div>
+      <p>적어 주신 내용은 택일에만 사용합니다. 제출하시면 확인하는 대로 입금 안내 문자를 드립니다.</p>
+    </div>
 
     <form class="order" id="orderForm" action="https://formsubmit.co/xtkrashleykim@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="[길일당] 새 택일 주문이 들어왔습니다">
+      <input type="hidden" name="_subject" value="[날결] 새 택일 주문이 들어왔습니다">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
       <input type="hidden" name="_next" id="nextUrl" value="">
-      <input type="hidden" name="_autoresponse" value="길일당에 택일을 주문해 주셔서 감사합니다. 주문 내용을 확인하는 대로 결제 금액과 입금 계좌를 문자로 안내드리겠습니다. 입금이 확인되면 약속드린 시간 안에 PDF 택일서를 이 이메일로 보내드립니다.">
+      <input type="hidden" name="_autoresponse" value="날결에 택일을 주문해 주셔서 감사합니다. 주문 내용을 확인하는 대로 결제 금액과 입금 계좌를 문자로 안내드리겠습니다. 입금이 확인되면 약속드린 시간 안에 PDF 택일서를 이 이메일로 보내드립니다.">
       <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
       <input type="hidden" name="결제예정금액" id="totalField" value="">
 
-      <fieldset>
-        <legend>1. 상품 선택</legend>
-        <div class="pick" id="productPick">
-          <label><input type="radio" name="상품" value="라이트 택일" data-price="19000" required> <span><b>라이트 택일</b><br><span class="hint">이사·입주·개업·계약·수술 등 1인 기준, 길일 3개</span></span><span class="p">19,000원</span></label>
-          <label><input type="radio" name="상품" value="결혼 택일" data-price="39000"> <span><b>결혼 택일</b><br><span class="hint">예비부부 두 분 기준, 길일 5개와 시간대</span></span><span class="p">39,000원</span></label>
-          <label><input type="radio" name="상품" value="출산 택일" data-price="79000"> <span><b>출산 택일</b><br><span class="hint">제왕절개·유도분만 날짜와 시간 후보 5개, 전화 설명 포함</span></span><span class="p">79,000원</span></label>
-        </div>
-        <div id="purposeBox" class="hidden">
-          <label for="purpose">택일 용도 <span class="req">*</span></label>
-          <select id="purpose" name="택일_용도">
-            <option value="">선택해 주세요</option>
-            <option>이사</option><option>입주</option><option>개업</option><option>계약·문서</option><option>수술·시술</option><option>여행·출국</option><option>기타</option>
-          </select>
-        </div>
-        <label>추가 옵션</label>
-        <div class="checks">
-          <label><input type="checkbox" name="옵션_급행" value="급행 24시간 (+10,000원)" data-price="10000"> 급행 24시간 이내 (+10,000원)</label>
-          <label id="optCall"><input type="checkbox" name="옵션_전화설명" value="15분 전화 설명 (+10,000원)" data-price="10000"> 15분 전화 설명 (+10,000원)</label>
-          <label id="optDir" class="hidden"><input type="checkbox" name="옵션_이사방위" value="이사 방위 (+10,000원)" data-price="10000"> 이사 방위 (+10,000원)</label>
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>2. 주문자 정보</legend>
-        <div class="row">
-          <div><label for="oname">이름 <span class="req">*</span></label><input type="text" id="oname" name="주문자_이름" required autocomplete="name"></div>
-          <div><label for="ophone">휴대폰 <span class="req">*</span></label><input type="tel" id="ophone" name="주문자_휴대폰" required placeholder="010-0000-0000" autocomplete="tel"></div>
-        </div>
-        <label for="oemail">이메일 (택일서 받을 주소) <span class="req">*</span></label>
-        <input type="email" id="oemail" name="email" required autocomplete="email">
-      </fieldset>
-
-      <fieldset>
-        <legend>3. 사주 정보</legend>
-        <div class="person" id="p1">
-          <h5 id="p1title">대상자</h5>
-          <div class="row">
-            <div><label>이름 <span class="req">*</span></label><input type="text" name="1_이름" required></div>
-            <div><label>성별 <span class="req">*</span></label><select name="1_성별" required><option value="">선택</option><option>여</option><option>남</option></select></div>
+      <fieldset aria-label="상품 선택">
+        <div class="lg">상품<small>하나를 골라 주세요</small></div>
+        <div class="fbody">
+          <div class="pick" id="productPick">
+            <label><input type="radio" name="상품" value="결혼 택일" data-price="39000" required><span><b>결혼 택일</b><br><span class="hint">두 분 기준, 길일 5개와 시간대</span></span><span class="p">39,000원</span></label>
+            <label><input type="radio" name="상품" value="출산 택일" data-price="79000"><span><b>출산 택일</b><br><span class="hint">날짜와 시간 후보 5개, 전화 설명 포함</span></span><span class="p">79,000원</span></label>
+            <label><input type="radio" name="상품" value="개인 택일" data-price="19000"><span><b>개인 택일</b><br><span class="hint">개업 · 계약 · 수술 등 한 분 기준, 길일 3개</span></span><span class="p">19,000원</span></label>
           </div>
-          <div class="row3">
-            <div><label>생년월일 <span class="req">*</span></label><input type="text" name="1_생년월일" required placeholder="예: 1992.05.17" inputmode="numeric"></div>
-            <div><label>양력/음력 <span class="req">*</span></label><select name="1_양음력" required><option>양력</option><option>음력</option><option>음력(윤달)</option></select></div>
-            <div><label>태어난 시간</label><select name="1_태어난시간" class="timesel"></select></div>
+          <div id="purposeBox" class="hidden">
+            <label for="purpose">택일 용도 <span class="req">*</span></label>
+            <select id="purpose" name="택일_용도">
+              <option value="">선택해 주세요</option>
+              <option>개업</option><option>계약 · 문서</option><option>수술 · 시술</option><option>출국 · 여행</option><option>면접 · 시험</option><option>기타</option>
+            </select>
           </div>
-        </div>
-
-        <div class="person hidden" id="p2">
-          <h5 id="p2title">신부</h5>
-          <div class="row">
-            <div><label>이름 <span class="req" id="p2req">*</span></label><input type="text" name="2_이름" class="p2field"></div>
-            <div><label>성별</label><select name="2_성별"><option value="">선택</option><option>여</option><option>남</option></select></div>
-          </div>
-          <div class="row3">
-            <div><label>생년월일 <span class="req">*</span></label><input type="text" name="2_생년월일" class="p2field" placeholder="예: 1993.11.02" inputmode="numeric"></div>
-            <div><label>양력/음력</label><select name="2_양음력"><option>양력</option><option>음력</option><option>음력(윤달)</option></select></div>
-            <div><label>태어난 시간</label><select name="2_태어난시간" class="timesel"></select></div>
-          </div>
-          <p class="hint" id="p2hint"></p>
-        </div>
-      </fieldset>
-
-      <fieldset>
-        <legend>4. 원하는 기간과 조건</legend>
-        <label for="period">원하는 기간 <span class="req">*</span></label>
-        <input type="text" id="period" name="원하는_기간" required placeholder="예: 2027년 3월 ~ 5월">
-        <div id="birthBox" class="hidden">
-          <div class="row">
-            <div><label>출산 방식 <span class="req">*</span></label><select name="출산_방식" id="birthType"><option value="">선택</option><option>제왕절개</option><option>유도분만</option><option>미정</option></select></div>
-            <div><label>출산 예정일</label><input type="text" name="출산_예정일" placeholder="예: 2027.04.20"></div>
-          </div>
-          <label>병원에서 가능한 날짜·시간 범위</label>
-          <input type="text" name="병원_가능범위" placeholder="예: 4/10~4/17, 평일 오전 9시~오후 4시">
+          <label>추가 옵션</label>
           <div class="checks">
-            <label><input type="checkbox" name="공휴일_가능" value="가능"> 주말·공휴일 출산 가능</label>
-            <label><input type="checkbox" name="야간_가능" value="가능"> 야간 출산 가능</label>
+            <label><input type="checkbox" name="옵션_급행" value="급행 24시간 (+10,000원)" data-price="10000"> 급행, 24시간 안에 발송 (+10,000원)</label>
+            <label id="optCall"><input type="checkbox" name="옵션_전화설명" value="15분 전화 설명 (+10,000원)" data-price="10000"> 15분 전화 설명 (+10,000원)</label>
           </div>
         </div>
-        <div id="moveBox" class="hidden">
-          <label>현재 주소와 이사 갈 지역 (시·구 단위면 충분합니다)</label>
-          <input type="text" name="이사_지역" placeholder="예: 서울 마포구 → 경기 고양시">
-        </div>
-        <label for="cond">가능한 요일·시간대, 꼭 피해야 할 날</label>
-        <input type="text" id="cond" name="가능요일_제외일" placeholder="예: 토·일만 가능, 5/5 제외">
-        <label for="memo">요청 사항</label>
-        <textarea id="memo" name="요청사항" placeholder="궁금한 점이나 고려할 사정이 있으면 적어 주세요."></textarea>
       </fieldset>
 
-      <fieldset>
-        <legend>5. 입금 및 동의</legend>
-        <label for="payer">입금자명 <span class="req">*</span></label>
-        <input type="text" id="payer" name="입금자명" required>
-        <p class="hint">계좌이체로 결제합니다. 주문 확인 후 입금 계좌를 문자로 안내드립니다.</p>
-        <div class="total"><span>결제 예정 금액</span><b id="totalView">0원</b></div>
-        <div class="checks agree">
-          <label><input type="checkbox" name="개인정보_동의" value="동의함" required> (필수) <a href="privacy.html" target="_blank">개인정보 수집·이용</a>에 동의합니다.</label>
-          <label><input type="checkbox" name="안내_확인" value="확인함" required> (필수) 택일서는 명리학에 근거한 참고 자료이며, 수술·출산은 의료진의 판단이 우선함을 확인합니다.</label>
+      <fieldset aria-label="주문자 정보">
+        <div class="lg">주문자<small>택일서를 받으실 분</small></div>
+        <div class="fbody">
+          <div class="row">
+            <div><label for="oname">이름 <span class="req">*</span></label><input type="text" id="oname" name="주문자_이름" required autocomplete="name"></div>
+            <div><label for="ophone">휴대폰 <span class="req">*</span></label><input type="tel" id="ophone" name="주문자_휴대폰" required placeholder="010-0000-0000" autocomplete="tel"></div>
+          </div>
+          <label for="oemail">이메일 <span class="req">*</span></label>
+          <input type="email" id="oemail" name="email" required autocomplete="email">
+          <p class="hint">택일서를 이 주소로 보내 드립니다.</p>
         </div>
       </fieldset>
-      <button class="btn" type="submit">주문서 제출하기</button>
+
+      <fieldset aria-label="사주 정보">
+        <div class="lg">사주 정보<small>태어난 시간을 모르셔도 됩니다</small></div>
+        <div class="fbody">
+          <div class="person" id="p1">
+            <h5 id="p1title">대상자</h5>
+            <div class="row">
+              <div><label>이름 <span class="req">*</span></label><input type="text" name="1_이름" required></div>
+              <div><label>성별 <span class="req">*</span></label><select name="1_성별" required><option value="">선택</option><option>여</option><option>남</option></select></div>
+            </div>
+            <div class="row3">
+              <div><label>생년월일 <span class="req">*</span></label><input type="text" name="1_생년월일" required placeholder="1992.05.17" inputmode="numeric"></div>
+              <div><label>양력 / 음력</label><select name="1_양음력"><option>양력</option><option>음력</option><option>음력 (윤달)</option></select></div>
+              <div><label>태어난 시간</label><select name="1_태어난시간" class="timesel"></select></div>
+            </div>
+          </div>
+          <div class="person hidden" id="p2">
+            <h5 id="p2title">신부</h5>
+            <div class="row">
+              <div><label>이름 <span class="req" id="p2req">*</span></label><input type="text" name="2_이름" class="p2field"></div>
+              <div><label>성별</label><select name="2_성별"><option value="">선택</option><option>여</option><option>남</option></select></div>
+            </div>
+            <div class="row3">
+              <div><label>생년월일 <span class="req" id="p2req2">*</span></label><input type="text" name="2_생년월일" class="p2field" placeholder="1993.11.02" inputmode="numeric"></div>
+              <div><label>양력 / 음력</label><select name="2_양음력"><option>양력</option><option>음력</option><option>음력 (윤달)</option></select></div>
+              <div><label>태어난 시간</label><select name="2_태어난시간" class="timesel"></select></div>
+            </div>
+            <p class="hint" id="p2hint"></p>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset aria-label="기간과 조건">
+        <div class="lg">기간과 조건<small>이 안에서 날을 고릅니다</small></div>
+        <div class="fbody">
+          <label for="period">원하는 기간 <span class="req">*</span></label>
+          <input type="text" id="period" name="원하는_기간" required placeholder="예: 2027년 4월 ~ 6월">
+          <div id="birthBox" class="hidden">
+            <div class="row">
+              <div><label>출산 방식 <span class="req">*</span></label><select name="출산_방식" id="birthType"><option value="">선택</option><option>제왕절개</option><option>유도분만</option><option>미정</option></select></div>
+              <div><label>출산 예정일</label><input type="text" name="출산_예정일" placeholder="2027.04.20"></div>
+            </div>
+            <label>병원에서 가능한 날짜와 시간</label>
+            <input type="text" name="병원_가능범위" placeholder="예: 4/10 ~ 4/17, 평일 오전 9시 ~ 오후 4시">
+            <div class="checks">
+              <label><input type="checkbox" name="주말공휴일_가능" value="가능"> 주말 · 공휴일 출산 가능</label>
+              <label><input type="checkbox" name="야간_가능" value="가능"> 야간 출산 가능</label>
+            </div>
+          </div>
+          <label for="cond">가능한 요일 · 시간대, 피해야 할 날</label>
+          <input type="text" id="cond" name="가능요일_제외일" placeholder="예: 토 · 일만 가능, 5월 5일 제외">
+          <label for="memo">요청 사항</label>
+          <textarea id="memo" name="요청사항" placeholder="고려할 사정이나 궁금한 점을 적어 주세요."></textarea>
+        </div>
+      </fieldset>
+
+      <fieldset aria-label="입금과 동의">
+        <div class="lg">입금과 동의<small>계좌이체로 결제합니다</small></div>
+        <div class="fbody">
+          <label for="payer">입금자명 <span class="req">*</span></label>
+          <input type="text" id="payer" name="입금자명" required>
+          <div class="total"><span>결제 예정 금액</span><b id="totalView">0원</b></div>
+          <div class="checks">
+            <label><input type="checkbox" name="개인정보_동의" value="동의함" required> (필수) <a href="privacy.html" target="_blank">개인정보 수집 · 이용</a>에 동의합니다.</label>
+            <label><input type="checkbox" name="안내_확인" value="확인함" required> (필수) 택일서는 명리학에 근거한 참고 자료이며, 수술 · 출산은 의료진의 판단이 우선함을 확인합니다.</label>
+          </div>
+        </div>
+      </fieldset>
+      <div class="submit-row"><div></div><button class="btn dark" type="submit">주문서 제출하기</button></div>
     </form>
   </div>
 </section>
 
-<section id="faq">
+<section id="faq" class="tint">
   <div class="wrap">
-    <div class="eyebrow">FAQ</div>
-    <h2>자주 묻는 질문</h2>
-    <details><summary>태어난 시간을 모르면 어떻게 하나요?</summary><p>시간을 몰라도 택일이 가능합니다. 년·월·일 세 기둥으로 보고, 시간에 따라 달라질 수 있는 부분은 택일서에 따로 적어 드립니다.</p></details>
-    <details><summary>달력의 손없는날과 무엇이 다른가요?</summary><p>손없는날은 누구에게나 같은 날입니다. 택일은 의뢰하신 분의 사주와 충돌하지 않고 도움이 되는 날을 고르는 것이라, 같은 손없는날이라도 사람마다 결과가 다릅니다.</p></details>
-    <details><summary>병원이나 예식장 일정과 안 맞으면요?</summary><p>출산 택일에는 1회 재선정이 포함되어 있습니다. 다른 상품은 후보일 재선정 옵션(9,900원)으로 다시 골라 드립니다.</p></details>
-    <details><summary>언제 받아볼 수 있나요?</summary><p>입금 확인 시점부터 라이트 택일은 48시간, 결혼·출산 택일은 72시간 이내에 보내드립니다. 급행 옵션을 고르시면 24시간 이내입니다.</p></details>
-    <details><summary>환불이 되나요?</summary><p>택일 작업을 시작하기 전에는 전액 환불해 드립니다. 작업이 시작된 뒤에는 개인 맞춤 상품 특성상 환불이 어렵습니다.</p></details>
-    <details><summary>사주 정보는 안전한가요?</summary><p>택일 작성에만 사용하고, 택일서 발송 후 1년이 지나면 파기합니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>을 확인해 주세요.</p></details>
+    <div class="sec-head">
+      <div><span class="lab">문의</span><h2>자주 묻는 질문</h2></div>
+      <p>더 궁금한 점은 주문서 요청 사항에 적어 주세요.</p>
+    </div>
+    <div class="faq">
+      <details><summary>태어난 시간을 모르면 어떻게 하나요?</summary><p>시간을 몰라도 택일할 수 있습니다. 년 · 월 · 일 세 기둥으로 보고, 시간에 따라 달라질 수 있는 부분은 택일서에 따로 적어 드립니다.</p></details>
+      <details><summary>달력의 손 없는 날과 무엇이 다른가요?</summary><p>손 없는 날은 누구에게나 같습니다. 택일은 의뢰하신 분의 사주와 부딪히지 않고 도움이 되는 날을 고르는 것이라, 같은 날이라도 사람마다 결과가 다릅니다.</p></details>
+      <details><summary>병원이나 예식장 일정과 맞지 않으면요?</summary><p>출산 택일에는 1회 재선정이 포함되어 있습니다. 다른 상품은 재선정 옵션(9,900원)으로 다시 골라 드립니다.</p></details>
+      <details><summary>언제 받아 볼 수 있나요?</summary><p>입금 확인 시점부터 개인 택일은 48시간, 결혼 · 출산 택일은 72시간 안에 보내 드립니다. 급행을 고르시면 24시간 안입니다.</p></details>
+      <details><summary>환불이 되나요?</summary><p>택일 작업을 시작하기 전에는 전액 환불해 드립니다. 작업을 시작한 뒤에는 개인 맞춤 상품이라 환불이 어렵습니다.</p></details>
+      <details><summary>사주 정보는 안전한가요?</summary><p>택일에만 사용하고, 택일서 발송 후 1년이 지나면 파기합니다. 자세한 내용은 <a href="privacy.html">개인정보처리방침</a>에 있습니다.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <h2>평생 기억할 날이라면,<br>한 번 더 살펴보세요</h2>
+    <a class="btn" href="#order">택일 주문하기</a>
   </div>
 </section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div><b>길일당</b> · 결혼·이사·출산 택일 전문 · <a href="privacy.html">개인정보처리방침</a></div>
-    <div class="biz">
-      상호: 길일당 · 대표: (입력 예정) · 사업자등록번호: (등록 후 기재)<br>
-      통신판매업 신고번호: (해당 시 기재) · 문의: 주문서 요청사항 또는 이메일
-    </div>
+    <div>날결 · 결혼 · 출산 · 개업 택일 · <a href="privacy.html">개인정보처리방침</a></div>
+    <div>대표 (입력 예정) · 사업자등록번호 (등록 후 기재) · 통신판매업 신고번호 (해당 시 기재)</div>
   </div>
 </footer>
 
 <script>
-(function(){
-  var f=document.getElementById('orderForm');
-  document.getElementById('nextUrl').value=new URL('thanks.html',location.href).href;
-
-  var times=['모름','자시 (23:30~01:29)','축시 (01:30~03:29)','인시 (03:30~05:29)','묘시 (05:30~07:29)','진시 (07:30~09:29)','사시 (09:30~11:29)','오시 (11:30~13:29)','미시 (13:30~15:29)','신시 (15:30~17:29)','유시 (17:30~19:29)','술시 (19:30~21:29)','해시 (21:30~23:29)','정확한 시각 아래 요청사항에 기재'];
-  document.querySelectorAll('.timesel').forEach(function(s){times.forEach(function(t){var o=document.createElement('option');o.textContent=t;s.appendChild(o);});});
-
-  function show(el,on){
-    el.classList.toggle('hidden',!on);
-    el.querySelectorAll('input,select,textarea').forEach(function(i){i.disabled=!on;});
+{
+  const STEMS='갑을병정무기경신임계', BRANCH='자축인묘진사오미신유술해';
+  const jdn=(y,m,d)=>{const a=Math.floor((14-m)/12),yy=y+4800-a,mm=m+12*a-3;return d+Math.floor((153*mm+2)/5)+365*yy+Math.floor(yy/4)-Math.floor(yy/100)+Math.floor(yy/400)-32045;};
+  const ganji=(y,m,d)=>{const i=(jdn(y,m,d)+49)%60;return STEMS[i%10]+BRANCH[i%12];};
+  const Y=2027,M=4,picks=[10,17,24];
+  const grid=document.getElementById('almGrid');
+  const dows=['일','월','화','수','목','금','토'];
+  let h=dows.map((d,i)=>`<div class="dow${i===0?' sun':''}">${d}</div>`).join('');
+  const first=new Date(Date.UTC(Y,M-1,1)).getUTCDay(), days=new Date(Date.UTC(Y,M,0)).getUTCDate();
+  for(let i=0;i<first;i++)h+='<div class="cell out"></div>';
+  for(let d=1;d<=days;d++){
+    const w=(first+d-1)%7, pk=picks.includes(d);
+    h+=`<div class="cell${w===0?' sun':''}${pk?' pick':''}"><span class="d">${d}</span><span class="g">${ganji(Y,M,d)}</span>${pk?'<span class="seal">吉</span>':''}</div>`;
   }
-  var $=function(id){return document.getElementById(id);};
-
-  function update(){
-    var sel=f.querySelector('input[name="상품"]:checked');
-    var p=sel?sel.value:'';
-    var light=p==='라이트 택일', wed=p==='결혼 택일', birth=p==='출산 택일';
-    show($('purposeBox'),light); $('purpose').required=light;
+  const tail=(7-(first+days)%7)%7;
+  for(let i=0;i<tail;i++)h+='<div class="cell out"></div>';
+  grid.innerHTML=h;
+}
+{
+  const f=document.getElementById('orderForm');
+  document.getElementById('nextUrl').value=new URL('thanks.html',location.href).href;
+  const times=['모름','자시 (23:30~01:29)','축시 (01:30~03:29)','인시 (03:30~05:29)','묘시 (05:30~07:29)','진시 (07:30~09:29)','사시 (09:30~11:29)','오시 (11:30~13:29)','미시 (13:30~15:29)','신시 (15:30~17:29)','유시 (17:30~19:29)','술시 (19:30~21:29)','해시 (21:30~23:29)','정확한 시각은 요청 사항에 기재'];
+  document.querySelectorAll('.timesel').forEach(s=>times.forEach(t=>{const o=document.createElement('option');o.textContent=t;s.appendChild(o);}));
+  const $=id=>document.getElementById(id);
+  const show=(el,on)=>{el.classList.toggle('hidden',!on);el.querySelectorAll('input,select,textarea').forEach(i=>{i.disabled=!on;});};
+  const update=()=>{
+    const sel=f.querySelector('input[name="상품"]:checked'), p=sel?sel.value:'';
+    const one=p==='개인 택일', wed=p==='결혼 택일', birth=p==='출산 택일';
+    show($('purposeBox'),one); $('purpose').required=one;
     show($('birthBox'),birth); $('birthType').required=birth;
-    var mv=light&&($('purpose').value==='이사'||$('purpose').value==='입주');
-    show($('optDir'),mv); show($('moveBox'),mv);
     show($('optCall'),!birth);
     show($('p2'),wed||birth);
     $('p1title').textContent=wed?'신랑 (또는 첫 번째 분)':birth?'엄마':'대상자';
     $('p2title').textContent=wed?'신부 (또는 두 번째 분)':'아빠';
-    $('p2hint').textContent=birth?'아빠 정보는 선택이지만, 적어 주시면 가족 조화까지 함께 봅니다.':'';
-    $('p2req').style.display=wed?'':'none';
-    document.querySelectorAll('.p2field').forEach(function(i){i.required=wed;});
-    var total=sel?Number(sel.dataset.price):0;
-    f.querySelectorAll('.checks input[data-price]').forEach(function(c){if(c.checked&&!c.disabled)total+=Number(c.dataset.price);});
+    $('p2hint').textContent=birth?'아빠 정보는 선택입니다. 적어 주시면 가족의 조화까지 함께 봅니다.':'';
+    $('p2req').style.display=$('p2req2').style.display=wed?'':'none';
+    document.querySelectorAll('.p2field').forEach(i=>{i.required=wed;});
+    let total=sel?Number(sel.dataset.price):0;
+    f.querySelectorAll('.checks input[data-price]').forEach(c=>{if(c.checked&&!c.disabled)total+=Number(c.dataset.price);});
     $('totalView').textContent=total.toLocaleString('ko-KR')+'원';
-    $('totalField').value=total.toLocaleString('ko-KR')+'원 (오픈 이벤트 적용 전)';
-  }
+    $('totalField').value=total.toLocaleString('ko-KR')+'원 (오픈 할인 적용 전)';
+  };
   f.addEventListener('change',update);
-  document.querySelectorAll('[data-pick]').forEach(function(a){
-    a.addEventListener('click',function(){
-      var r=f.querySelector('input[name="상품"][value="'+a.dataset.pick+'"]');
-      if(r){r.checked=true;update();}
-    });
-  });
+  document.querySelectorAll('[data-pick]').forEach(a=>a.addEventListener('click',()=>{const r=f.querySelector(`input[name="상품"][value="${a.dataset.pick}"]`);if(r){r.checked=true;update();}}));
   update();
-})();
+}
 </script>
 </body>
 </html>
