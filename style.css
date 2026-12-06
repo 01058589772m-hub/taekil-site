@@ -191,3 +191,38 @@ footer a{color:#c9c4ba}
 .doc ul{padding-left:20px}
 @media(max-width:900px){.hero .facts{display:none}.hero .acts{margin-top:26px}.hero h1{margin:12px 0 16px}.hero .wrap{gap:36px;padding-top:40px}}
 @media(max-width:480px){.hero p.sub{font-size:16px}.cell{padding:4px 4px}.cell .g{font-size:10px;letter-spacing:0}}
+
+/* 날짜 감정 · 무료 날짜 확인 · 택일 기준 (2026-12-07) */
+.item.gam{background:#fff;margin:0 calc(-1*clamp(12px,2vw,24px));padding-left:clamp(12px,2vw,24px);padding-right:clamp(12px,2vw,24px);border-bottom:1px solid var(--ink)}
+.item.gam h3:after{content:"가장 먼저";display:inline-block;margin-left:10px;vertical-align:5px;font:500 11px "IBM Plex Sans KR",sans-serif;color:var(--seal);border:1px solid var(--seal);padding:1px 7px}
+.free{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+@media(max-width:860px){.free{grid-template-columns:minmax(0,1fr)}}
+.free .alm{box-shadow:none;border:1px solid var(--rule)}
+.fnav{display:flex;gap:6px}
+.fnav button{width:44px;height:44px;border:1px solid var(--rule);background:#fff;font-size:20px;cursor:pointer;color:var(--ink)}
+.fnav button:disabled{opacity:.3;cursor:default}
+.cell.fc{font:inherit;color:inherit;text-align:left;background:transparent;border-top:0;border-left:0;cursor:pointer}
+.cell.fc:hover{background:#fff}
+.cell.fc:focus-visible{outline:2px solid var(--ink);outline-offset:-2px}
+.cell.son{background:rgba(179,55,42,.06)}
+.cell.son .g{color:var(--seal)}
+.cell.sel{box-shadow:inset 0 0 0 2px var(--ink);background:#fff}
+.f-foot .k-son:before{border:0 !important;background:rgba(179,55,42,.18)}
+.fday{border-top:2px solid var(--ink);padding-top:16px}
+.fday .lab2{font-size:13px;color:var(--stone)}
+.fd-empty{color:var(--stone);margin-top:10px}
+.fd-date{font-family:"Hahmlet",serif;font-size:32px;line-height:1.2;margin:6px 0 14px}
+.fd-date small{font-size:16px;color:var(--stone)}
+.fday dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;font-size:15px;border-bottom:1px solid var(--rule);padding-bottom:14px}
+.fday dt{color:var(--stone)}
+.fd-note{color:var(--stone);font-size:14px;margin:14px 0 16px}
+ol.crit{list-style:none;counter-reset:c;border-top:2px solid var(--ink)}
+ol.crit li{counter-increment:c;display:grid;grid-template-columns:56px minmax(0,1fr) minmax(0,2fr);gap:12px 24px;padding:22px 0;border-bottom:1px solid var(--rule);align-items:baseline}
+ol.crit li:before{content:counter(c);font-family:"Hahmlet",serif;font-size:28px;color:var(--seal);line-height:1}
+ol.crit b{font-family:"Hahmlet",serif;font-weight:400;font-size:20px}
+ol.crit span{color:var(--stone);font-size:15px}
+@media(max-width:760px){ol.crit li{grid-template-columns:40px minmax(0,1fr)}ol.crit span{grid-column:2}}
+.sheet-s{grid-column:2;margin-top:-8px}
+@media(max-width:860px){.sheet-s{grid-column:auto}}
+.verdict{font-size:15px;margin:4px 0 14px}
+.verdict b{display:inline-block;border:1.5px solid var(--seal);color:var(--seal);padding:0 8px;margin-right:8px;font-weight:500}
