@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+Disallow: /thanks.html
+Sitemap: https://01058589772m-hub.github.io/taekil-site/sitemap.xml
